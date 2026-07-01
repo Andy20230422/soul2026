@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>【首爾】熱門景點連結彙整 — 2A夫妻</title>
+  <link rel="icon" href="data:;base64,iVBORw0KGgo=">
+  <style>
+:root{
+  --bg:#f3efe9;          /* 紙感米色 */
+  --card:#ffffff;
+  --accent:#2f5d62;      /* 深墨綠藍 */
+  --kkday:#9aa6b2;       /* 霧藍灰 */
+  --klook:#a8b8a5;       /* 鼠尾草綠 */
+  --agoda:#b39a78;       /* 香檳棕 */
+}
+    html,body{height:100%;margin:0;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,"Noto Sans CJK TC","Microsoft JhengHei",sans-serif;background:var(--bg);color:var(--accent)}
+    .wrap{max-width:980px;margin:32px auto;padding:28px}
+    header{display:flex;align-items:center;gap:16px}
+    .logo{width:68px;height:68px;border-radius:12px;overflow:hidden;display:flex;align-items:center;justify-content:center}
+    .logo img{width:100%;height:100%;object-fit:contain}
+    /* 調整 h1 樣式以適應國旗 */
+    h1{font-size:20px;margin:0;display:flex;align-items:center;} 
+    h1 .flag{
+      margin-right: 8px;
+      font-size: 24px; /* 國旗字體加大，確保可見 */
+    } 
+
+    p.lead{margin:6px 0 18px;color:#4a4a4a}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+    .card{background:var(--card);border-radius:12px;padding:14px;box-shadow:0 6px 18px rgba(10,10,10,0.06);border:1px solid rgba(0,0,0,0.04)}
+    .card h2{margin:0 0 8px;font-size:16px}
+    .links{display:flex;flex-direction:column;gap:8px}
+    a.link{display:inline-block;padding:10px 14px;border-radius:8px;text-decoration:none;background:var(--accent);color:#fff;font-size:14px;font-weight:bold;transition:transform 0.2s,box-shadow 0.2s, background 0.2s, color 0.2s}
+    a.link:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,0.2);background:#184b6a;color:#fff}
+    /* KKday 樣式 */
+    .card.kkday h2,
+    .card.kkday a.link {
+      background: var(--kkday);
+      color: #fff;
+    }
+    .card.kkday h2 {
+      padding: 6px 10px;
+      border-radius: 8px;
+      margin-bottom: 8px;
+      font-weight: bold;
+    }
+    .card.kkday a.link {
+      background: var(--kkday);
+      color: #fff;
+    }
+    .card.kkday a.link:hover {
+      background: #6c7891;
+      color: #fff;
+    }
+    /* Klook 樣式 */
+    .card.klook h2,
+    .card.klook a.link {
+      background: var(--klook);
+      color: #fff;
+    }
+    .card.klook h2 {
+      padding: 6px 10px;
+      border-radius: 8px;
+      margin-bottom: 8px;
+      font-weight: bold;
+    }
+    .card.klook a.link {
+      background: var(--klook);
+      color: #fff;
+    }
+    .card.klook a.link:hover {
+      background: #7b8e81;
+      color: #fff;
+    }
+    /* Agoda 樣式（使用 #a68a64）*/
+    .card.agoda h2,
+    .card.agoda a.link {
+      background: var(--agoda);
+      color: #fff;
+    }
+    .card.agoda h2 {
+      padding: 6px 10px;
+      border-radius: 8px;
+      margin-bottom: 8px;
+      font-weight: bold;
+    }
+    .card.agoda a.link {
+      background: var(--agoda);
+      color: #fff;
+    }
+    .card.agoda a.link:hover {
+      /* 深色 hover 效果（比 #a68a64 稍深） */
+      background: #8d7555;
+      color: #fff;
+    }
+    .small{font-size:12px;color:#666;margin-top:10px}
+    footer{margin-top:18px;font-size:13px;color:#555}
+    @media (max-width:420px){.wrap{padding:16px}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo"><img src="2acoupleV3.png" alt="2A夫妻 Logo"></div>
+      <div>
+        <h1>【首爾】熱門景點連結彙整</h1>
+        <p class="lead">精選KKday／Klook景點門票、eSIM、行程、交通卡、機場接送</p>
+      </div>
+    </header>
+
+    <main class="grid">
+      <!-- Agoda住宿卡片 -->
+      <section class="card agoda">
+        <h2>🌟【首爾住宿】</h2>
+        <div class="links">
+          <a class="link" href="https://agoda.tpx.gr/abwseCWv" target="_blank" rel="noopener">首爾弘大智選假日酒店</a>
+        </div>
+      </section>
+
+      <section class="card kkday">
+        <h2>🌟【Kkday首爾網路】</h2>
+        <div class="links">
+          <a class="link" href="https://reurl.cc/N2zvNQ" target="_blank" rel="noopener">韓國5G eSIM</a>
+          <a class="link" href="https://reurl.cc/kpGx83" target="_blank" rel="noopener">韓國SIM卡</a>
+          <a class="link" href="https://reurl.cc/6GAobr" target="_blank" rel="noopener">韓國 WIFI</a>
+        </div>
+      </section>
+
+      <section class="card kkday">
+        <h2>🌟【Kkday首爾交通】</h2>
+        <div class="links">
+          <a class="link" href="https://reurl.cc/aX6oWD" target="_blank" rel="noopener">首爾轉轉卡</a>
+          <a class="link" href="https://reurl.cc/j6bzon" target="_blank" rel="noopener">WOWPASS韓國預付卡</a>
+          <a class="link" href="https://reurl.cc/8e1EOy" target="_blank" rel="noopener">桃園機場接機送機</a>
+          <a class="link" href="https://reurl.cc/vE9YEj" target="_blank" rel="noopener">韓國仁川機場機場快線</a>
+          <a class="link" href="https://reurl.cc/Z2YKzW" target="_blank" rel="noopener">仁川機場接送</a>
+          <a class="link" href="https://reurl.cc/L29yZL" target="_blank" rel="noopener">AREX韓國首爾仁川機場快線</a>
+          <a class="link" href="https://reurl.cc/YDZgox" target="_blank" rel="noopener">仁川機場接送｜機場巴士</a>
+          <a class="link" href="https://reurl.cc/grLVb7" target="_blank" rel="noopener">K-LIMOUSINE 機場巴士客運</a>
+          <a class="link" href="https://reurl.cc/N2zvox" target="_blank" rel="noopener">南怡島 10 小時包車</a>
+          <a class="link" href="https://reurl.cc/kpGxWb" target="_blank" rel="noopener">南怡島交通接駁</a>
+          <a class="link" href="https://reurl.cc/GaM8OZ" target="_blank" rel="noopener">德威航空・首爾/大邱/濟州</a>
+          <a class="link" href="https://reurl.cc/M2npVk" target="_blank" rel="noopener">易斯達航空．首爾/濟州/釜山/清州</a>
+          <a class="link" href="https://reurl.cc/EmOxL0" target="_blank" rel="noopener">愛寶樂園接駁車</a>
+        </div>
+      </section>
+
+      <section class="card kkday">
+        <h2>🌟【Kkday首爾門票】</h2>
+        <div class="links">
+          <a class="link" href="https://reurl.cc/3kdg98" target="_blank" rel="noopener">韓國汗蒸幕AQUAFIELD</a>
+          <a class="link" href="https://reurl.cc/qpM72N" target="_blank" rel="noopener">東大門 SPAREX 汗蒸幕</a>
+          <a class="link" href="https://reurl.cc/lp3mnq" target="_blank" rel="noopener">首爾樂天世界塔觀景台 Seoul Sky</a>
+          <a class="link" href="https://reurl.cc/L29yV4" target="_blank" rel="noopener">首爾塔</a>
+          <a class="link" href="https://reurl.cc/N2zvn9" target="_blank" rel="noopener">韓國猛男秀Wild Wild</a>
+          <a class="link" href="https://reurl.cc/Wbp6V9" target="_blank" rel="noopener">首爾NANTA亂打秀</a>
+          <a class="link" href="https://reurl.cc/8e1ELy" target="_blank" rel="noopener">SEA LIFE COEX 首爾水族館</a>
+          <a class="link" href="https://reurl.cc/j6bz2n" target="_blank" rel="noopener">汝矣島漢江公園衣戀遊輪</a>
+          <a class="link" href="https://reurl.cc/bd1QgM" target="_blank" rel="noopener">Zoolung Zoolung室內動物園</a>
+          <a class="link" href="https://reurl.cc/R2a5or" target="_blank" rel="noopener">首爾樂天世界水族館</a>
+        </div>
+      </section>
+
+      <section class="card kkday">
+        <h2>🌟【Kkday首爾行程】</h2>
+        <div class="links">
+          <a class="link" href="https://reurl.cc/18r68D" target="_blank" rel="noopener">首爾景福宮韓服｜西花韓</a>
+          <a class="link" href="https://reurl.cc/V2yAnY" target="_blank" rel="noopener">首爾景福宮韓服｜宮女狐韓服</a>
+          <a class="link" href="https://reurl.cc/N2zvO9" target="_blank" rel="noopener">首爾景福宮韓服｜藝人韓服</a>
+          <a class="link" href="https://reurl.cc/xWz5oV" target="_blank" rel="noopener">弘大Time on me攝影棚證件照</a>
+          <a class="link" href="https://reurl.cc/2a51Nr" target="_blank" rel="noopener">DMZ 非軍事區之旅</a>
+          <a class="link" href="https://reurl.cc/Wbp6bD" target="_blank" rel="noopener">南怡島一日遊</a>
+          <a class="link" href="https://reurl.cc/6GAoYb" target="_blank" rel="noopener">南怡島・江村鐵路自行車一日遊</a>
+          <a class="link" href="https://reurl.cc/7E6GNb" target="_blank" rel="noopener">首爾採草莓一日遊</a>
+          <a class="link" href="https://reurl.cc/2a51eO" target="_blank" rel="noopener">首爾近郊一日遊自選行程</a>
+          <a class="link" href="https://reurl.cc/yOxdGO" target="_blank" rel="noopener">伊利希安江村 冬季滑雪一日遊</a>
+        </div>
+      </section>
+
+      <section class="card klook">
+        <h2>🌍【Klook首爾交通】</h2>
+        <div class="links">
+          <a class="link" href="https://reurl.cc/vE9l9A" target="_blank" rel="noopener">T-money 卡</a>
+          <a class="link" href="https://reurl.cc/grLOLV" target="_blank" rel="noopener">首爾轉轉卡</a>
+          <a class="link" href="https://reurl.cc/bd1LZ6" target="_blank" rel="noopener">AREX 韓國首爾機場快線</a>
+          <a class="link" href="https://reurl.cc/npW9Qv" target="_blank" rel="noopener">韓國高速巴士</a>
+          <a class="link" href="https://reurl.cc/A9GQEZ" target="_blank" rel="noopener">KTX 韓國鐵路通票</a>
+          <a class="link" href="https://reurl.cc/3kdvrL" target="_blank" rel="noopener">首爾 - 愛寶樂園穿梭巴士</a>
+          <a class="link" href="https://reurl.cc/GaMWZp" target="_blank" rel="noopener">K-LIMOUSINE 機場巴士</a>
+          <a class="link" href="https://reurl.cc/N2zV1n" target="_blank" rel="noopener">首爾巴士車票</a>
+        </div>
+      </section>
+
+      <section class="card klook">
+        <h2>🌍【Klook首爾景點】</h2>
+        <div class="links">
+          <a class="link" href="https://reurl.cc/7E6591" target="_blank" rel="noopener">Klook 首爾景點通票</a>
+          <a class="link" href="https://reurl.cc/dpK6rz" target="_blank" rel="noopener">首爾樂天世界</a>
+          <a class="link" href="https://reurl.cc/j6bLd1" target="_blank" rel="noopener">首爾塔</a>
+          <a class="link" href="https://reurl.cc/epj15M" target="_blank" rel="noopener">龍仁愛寶樂園</a>
+          <a class="link" href="https://reurl.cc/npWeV2" target="_blank" rel="noopener">首爾亂打表演</a>
+          <a class="link" href="https://reurl.cc/7E6521" target="_blank" rel="noopener">首爾樂天世界塔 Seoul Sky</a>
+          <a class="link" href="https://reurl.cc/dpK60z" target="_blank" rel="noopener">COEX 水族館</a>
+          <a class="link" href="https://reurl.cc/4l2ZRj" target="_blank" rel="noopener">汝矣島伊蘭漢江遊覽船</a>
+          <a class="link" href="https://reurl.cc/Q28zd2" target="_blank" rel="noopener">WILD WILD猛男音樂劇</a>
+          <a class="link" href="https://reurl.cc/L29Rde" target="_blank" rel="noopener">愛來魔相4D藝術館</a>
+          <a class="link" href="https://reurl.cc/N2zV6e" target="_blank" rel="noopener">首爾樂天世界水族館</a>
+          <a class="link" href="https://reurl.cc/N2zVXe" target="_blank" rel="noopener">樂天世界 梨花校服租借</a>
+          <a class="link" href="https://reurl.cc/18ryYW" target="_blank" rel="noopener">首爾樂園</a>
+          <a class="link" href="https://reurl.cc/GaMWmW" target="_blank" rel="noopener">K-pop 首爾塗鴉秀</a>
+          <a class="link" href="https://reurl.cc/V2yk55" target="_blank" rel="noopener">Zoolung Zoolung室內動物園</a>
+          <a class="link" href="https://reurl.cc/YDZyjD" target="_blank" rel="noopener">Aquafield水療</a>
+          <a class="link" href="https://reurl.cc/j6bLgZ" target="_blank" rel="noopener">江村鐵道自行車門票</a>
+        </div>
+      </section>
+
+      <section class="card klook">
+        <h2>🌍【Klook首爾行程】</h2>
+        <div class="links">
+          <a class="link" href="https://reurl.cc/3kdv50" target="_blank" rel="noopener">南怡島全包行程</a>
+          <a class="link" href="https://reurl.cc/R2axj6" target="_blank" rel="noopener">南怡島之旅</a>
+          <a class="link" href="https://reurl.cc/xWznOe" target="_blank" rel="noopener">DMZ 非軍事區之旅</a>
+          <a class="link" href="https://reurl.cc/6GArEr" target="_blank" rel="noopener">首爾景福宮｜Hanboknam</a>
+          <a class="link" href="https://reurl.cc/WbplrD" target="_blank" rel="noopener">南怡島私人之旅</a>
+          <a class="link" href="https://reurl.cc/O6x94v" target="_blank" rel="noopener">南怡島・鐵道自行車一日遊</a>
+          <a class="link" href="https://reurl.cc/R2axOg" target="_blank" rel="noopener">首爾愛寶樂園一日遊</a>
+          <a class="link" href="https://reurl.cc/yOxzm2" target="_blank" rel="noopener">DMZ非軍事區深度遊</a>
+          <a class="link" href="https://reurl.cc/3kdvOM" target="_blank" rel="noopener">首爾市區隨上隨下觀光巴士之旅</a>
+          <a class="link" href="https://reurl.cc/9Wg2VY" target="_blank" rel="noopener">維瓦爾第度假村滑雪一日遊</a>
+        </div>
+      </section>
+
+    </main>
+
+    <footer>
+      <div class="small">「Amber+Andy＝2A夫妻」專門分享出國自由行的頻道</div>
+    </footer>
+  </div>
+</body>
+</html>
